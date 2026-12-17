@@ -1,0 +1,58 @@
+<!DOCTYPE html><html lang="fr"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Git Flow · Gitlo</title><meta name="description" content="Features, releases et hotfixes sans l'extension git-flow, avec la même configuration."><link rel="canonical" href="https://gitlo.imamdev.fr/fr/docs/git-flow/"><link rel="alternate" hreflang="fr" href="https://gitlo.imamdev.fr/fr/docs/git-flow/"><link rel="alternate" hreflang="en" href="https://gitlo.imamdev.fr/en/docs/git-flow/"><link rel="icon" type="image/png" href="/logo.png"><meta property="og:type" content="website"><meta property="og:title" content="Git Flow · Gitlo"><meta property="og:description" content="Features, releases et hotfixes sans l'extension git-flow, avec la même configuration."><meta property="og:image" content="https://gitlo.imamdev.fr/logo.png"><meta property="og:locale" content="fr_FR"><meta name="twitter:card" content="summary"><script>
+      try {
+        const saved = localStorage.getItem('gitlo-theme');
+        if (saved === 'light' || saved === 'dark') document.documentElement.dataset.theme = saved;
+      } catch {}
+    </script><script defer src="https://stats.imamdev.fr/script.js" data-website-id="29a980e3-3a11-45af-b08d-0440c025eb9b" data-domains="gitlo.imamdev.fr"></script><link rel="stylesheet" href="/_astro/changelog.Bu9qhlOW.css"></head> <body> <header class="topbar"> <a class="brand" href="/fr/"><img src="/logo.png" alt="" width="26" height="26">Gitlo</a> <nav class="links hud" aria-label="Sections du site"> <a href="/fr/#features">Fonctionnalités</a><a href="/fr/download/">Télécharger</a><a href="/fr/changelog/">Nouveautés</a><a href="/fr/docs/" aria-current="page">Documentation</a> </nav> <div class="langs hud" role="group" aria-label="Langue"> <a href="/fr/docs/git-flow/" hreflang="fr" lang="fr" aria-current="true">fr</a><a href="/en/docs/git-flow/" hreflang="en" lang="en" aria-current="false">en</a> </div> <div class="themes" role="group" aria-label="Thème"> <button type="button" data-set-theme="auto" aria-label="Thème du système" title="Thème du système"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H4zM9 20h6M12 16v4"></path></svg></button><button type="button" data-set-theme="light" aria-label="Thème clair" title="Thème clair"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM12 3v1.5M12 19.5V21M3 12h1.5M19.5 12H21M5.6 5.6l1 1M17.4 17.4l1 1M5.6 18.4l1-1M17.4 6.6l1-1"></path></svg></button><button type="button" data-set-theme="dark" aria-label="Thème sombre" title="Thème sombre"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"></path></svg></button> </div> <a class="topbar__cta" href="/fr/download/"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M8 11l4 4 4-4M4 20h16"></path></svg><span>Télécharger</span></a> </header> <main class="page">  <section class="section"> <div class="bar hud"><p><span>01 /</span> Documentation</p><p>3 / 6</p></div> <div class="docs"> <nav class="docs__nav" aria-label="Documentation"> <p class="hud">Documentation</p> <a href="/fr/docs/getting-started/"> Bien démarrer </a><a href="/fr/docs/shortcuts/"> Raccourcis clavier </a><a href="/fr/docs/git-flow/" aria-current="page"> Git Flow </a><a href="/fr/docs/accounts/"> Comptes et hébergeurs </a><a href="/fr/docs/network-shares/"> Dépôts sur un partage réseau </a><a href="/fr/docs/faq/"> FAQ et dépannage </a> </nav> <article class="prose"> <h1>Git Flow</h1> <p class="intro">Features, releases et hotfixes sans l&#39;extension git-flow, avec la même configuration.</p> <p>Gitlo applique le modèle Git Flow avec des commandes git ordinaires. Il lit et écrit la même configuration que
+l’extension <code>git-flow</code> (<code>gitflow.branch.*</code> et <code>gitflow.prefix.*</code> dans <code>.git/config</code>), ce qui permet d’utiliser
+l’une ou l’autre sur le même dépôt.</p>
+<h2 id="initialiser">Initialiser</h2>
+<p>Cliquez sur le bouton <strong>Flow</strong> de la barre d’outils, ou lancez <em>Flow : initialiser / configurer Git Flow…</em> depuis la palette.
+Choisissez la branche de production (<code>main</code> ou <code>master</code>), la branche de développement (<code>develop</code>), les préfixes
+(<code>feature/</code>, <code>release/</code>, <code>hotfix/</code>, <code>bugfix/</code>, <code>support/</code>) et le préfixe de tag (par exemple <code>v</code>).</p>
+<h2 id="démarrer-une-branche">Démarrer une branche</h2>
+<p>Lancez <em>Flow : démarrer une feature / une release / un hotfix…</em>.</p>
+<ul>
+<li>Pour une release ou un hotfix, Gitlo propose la version suivante d’après le dernier tag.</li>
+<li>Une seule release peut être en cours à la fois, comme le prévoit Git Flow.</li>
+</ul>
+<h2 id="publier">Publier</h2>
+<p><em>Flow : publier la branche courante</em> pousse la branche (<code>push -u</code>), puis propose d’ouvrir une pull request
+(vers <code>develop</code> pour une feature).</p>
+<h2 id="terminer">Terminer</h2>
+<p><em>Flow : terminer la branche courante…</em> ouvre une fenêtre qui affiche à l’avance les commandes exactes qui seront exécutées.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Branche</th><th>Ce que fait « Terminer »</th></tr></thead><tbody><tr><td>feature / bugfix</td><td>merge <code>--no-ff</code> (ou squash puis commit) dans <code>develop</code></td></tr><tr><td>release</td><td>merge dans la branche de production, tag annoté, puis merge du tag dans <code>develop</code></td></tr><tr><td>hotfix</td><td>comme une release, mais le tag est fusionné dans la release en cours s’il y en a une, sinon dans <code>develop</code></td></tr></tbody></table>
+<p>Options : terminer par une pull request plutôt qu’en local, squash, suppression de la branche locale et distante, push.
+Le tag est signé si <code>commit.gpgsign</code> est activé.</p>
+<h3 id="vérifications">Vérifications</h3>
+<p>Avant de commencer, Gitlo vérifie que la copie de travail est propre, qu’aucune opération n’est en cours et que
+les branches ne sont pas en retard sur leur distant. Ces trois points sont bloquants. Les conflits prévisibles sont
+annoncés à l’avance (<code>git merge-tree</code>), sans bloquer.</p>
+<h3 id="conflit-et-annulation">Conflit et annulation</h3>
+<ul>
+<li>Si un merge produit un conflit, résolvez-le puis cliquez sur <strong>Continuer</strong> dans le bandeau : la finalisation reprend
+là où elle s’était arrêtée (<em>Flow : reprendre la finalisation</em>).</li>
+<li>Une finalisation complète faite en local s’annule en une seule fois avec <kbd>Ctrl</kbd> <kbd>Z</kbd>, tag compris.
+En revanche, une finalisation reprise après un conflit, ou qui a fait un push, ne peut pas être annulée.</li>
+</ul> <nav class="pager"> <a href="/fr/docs/shortcuts/"> <small>←</small> Raccourcis clavier </a> <a href="/fr/docs/accounts/"> <small>→</small> Comptes et hébergeurs </a> </nav> </article> <aside class="docs__toc"> <p class="hud">Sur cette page</p> <a href="#initialiser">Initialiser</a><a href="#démarrer-une-branche">Démarrer une branche</a><a href="#publier">Publier</a><a href="#terminer">Terminer</a> </aside> </div> </section>  <footer> <p>Gitlo, client Git desktop. Conçu et développé par <a href="https://imamdev.fr/" rel="author">Imam MAASSOU</a> · © 2026</p> <a href="https://github.com/IMAMx39/gitlo-releases/releases">Releases sur GitHub</a> <a href="https://github.com/IMAMx39/gitlo-releases/issues">Signaler un problème</a> <a href="/fr/license/">Licence</a> </footer> </main> <script type="module">const s=document.documentElement,c=[...document.querySelectorAll("[data-set-theme]")],l=()=>c.forEach(e=>e.setAttribute("aria-pressed",String(e.dataset.setTheme===(s.dataset.theme||"auto"))));c.forEach(e=>e.addEventListener("click",()=>{const t=e.dataset.setTheme;t==="auto"?delete s.dataset.theme:s.dataset.theme=t;try{t==="auto"?localStorage.removeItem("gitlo-theme"):localStorage.setItem("gitlo-theme",t)}catch{}}));new MutationObserver(l).observe(s,{attributeFilter:["data-theme"]});l();document.querySelectorAll(".views").forEach(e=>{const t=e.closest(".window")?.querySelector(".shot"),o=[...e.querySelectorAll("button")];o.forEach(a=>a.addEventListener("click",()=>{o.forEach(r=>r.setAttribute("aria-pressed",String(r===a))),t&&(t.src=a.dataset.src,t.alt=a.dataset.alt)}))});</script> </body> </html>

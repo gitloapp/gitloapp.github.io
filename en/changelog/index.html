@@ -1,0 +1,117 @@
+<!DOCTYPE html><html lang="en"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>What&#39;s new · Gitlo</title><meta name="description" content="Gitlo, a fast, keyboard-driven desktop Git client for Windows, macOS and Linux: commit graph, line staging, Git Flow, integrated terminal, GitHub, GitLab and Gitea."><link rel="canonical" href="https://gitlo.imamdev.fr/en/changelog/"><link rel="alternate" hreflang="fr" href="https://gitlo.imamdev.fr/fr/changelog/"><link rel="alternate" hreflang="en" href="https://gitlo.imamdev.fr/en/changelog/"><link rel="icon" type="image/png" href="/logo.png"><meta property="og:type" content="website"><meta property="og:title" content="What's new · Gitlo"><meta property="og:description" content="Gitlo, a fast, keyboard-driven desktop Git client for Windows, macOS and Linux: commit graph, line staging, Git Flow, integrated terminal, GitHub, GitLab and Gitea."><meta property="og:image" content="https://gitlo.imamdev.fr/logo.png"><meta property="og:locale" content="en_US"><meta name="twitter:card" content="summary"><script>
+      try {
+        const saved = localStorage.getItem('gitlo-theme');
+        if (saved === 'light' || saved === 'dark') document.documentElement.dataset.theme = saved;
+      } catch {}
+    </script><script defer src="https://stats.imamdev.fr/script.js" data-website-id="29a980e3-3a11-45af-b08d-0440c025eb9b" data-domains="gitlo.imamdev.fr"></script><link rel="stylesheet" href="/_astro/changelog.Bu9qhlOW.css"></head> <body> <header class="topbar"> <a class="brand" href="/en/"><img src="/logo.png" alt="" width="26" height="26">Gitlo</a> <nav class="links hud" aria-label="Site sections"> <a href="/en/#features">Features</a><a href="/en/download/">Download</a><a href="/en/changelog/" aria-current="page">What&#39;s new</a><a href="/en/docs/">Docs</a> </nav> <div class="langs hud" role="group" aria-label="Language"> <a href="/fr/changelog/" hreflang="fr" lang="fr" aria-current="false">fr</a><a href="/en/changelog/" hreflang="en" lang="en" aria-current="true">en</a> </div> <div class="themes" role="group" aria-label="Theme"> <button type="button" data-set-theme="auto" aria-label="System theme" title="System theme"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H4zM9 20h6M12 16v4"></path></svg></button><button type="button" data-set-theme="light" aria-label="Light theme" title="Light theme"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM12 3v1.5M12 19.5V21M3 12h1.5M19.5 12H21M5.6 5.6l1 1M17.4 17.4l1 1M5.6 18.4l1-1M17.4 6.6l1-1"></path></svg></button><button type="button" data-set-theme="dark" aria-label="Dark theme" title="Dark theme"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"></path></svg></button> </div> <a class="topbar__cta" href="/en/download/"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M8 11l4 4 4-4M4 20h16"></path></svg><span>Download</span></a> </header> <main class="page">  <section class="section"> <div class="bar hud"><p><span>01 /</span> What&#39;s new</p><p>0.2.1</p></div> <header class="head head--small"> <h1>What&#39;s new</h1> <p>Release notes for every version of Gitlo. Release notes are written in French.</p> </header>  <ol class="versions"> <li id="v0.2.1"> <div class="versions__id"> <a href="#v0.2.1">v0.2.1</a> <time datetime="2026-11-23T15:19:13Z">November 23, 2026</time> </div> <div>  <pre lang="fr">🔍 Diff plus lisible
+   Sur une ligne modifiée, seuls les mots qui changent sont
+   surlignés, en unifié comme en côte à côte.
+   Nouveau bouton pour replier les lignes longues au lieu de
+   les faire défiler.
+
+↔️ Côte à côte : défilement horizontal
+   Les lignes longues se lisent enfin jusqu&#39;au bout : les deux
+   colonnes défilent ensemble (barre en bas, Maj+molette ou
+   pavé tactile), les numéros de ligne restent en place.
+   La répartition gauche / droite est gardée d&#39;un lancement
+   à l&#39;autre.
+
+⌨️ Naviguer au clavier dans le diff
+   Ctrl+F : rechercher dans le diff (Entrée / Maj+Entrée pour
+   passer d&#39;une occurrence à l&#39;autre).
+   Alt+↑ / Alt+↓ : bloc de modifications précédent / suivant.
+   Alt+← / Alt+→ : fichier précédent / suivant du commit.
+
+📐 Détail d&#39;un commit
+   Le panneau d&#39;infos garde une largeur fixe et ne peut plus
+   écraser le diff ; sa largeur est mémorisée (double-clic
+   sur le séparateur pour la rétablir).
+   Un bouton le masque pour afficher le diff en pleine largeur.
+
+🛠️ Corrections
+   Plus de texte coupé ni de débordement dans la liste des
+   modifications et la résolution de conflits quand le
+   panneau est étroit.
+   Fin des lignes longues du diff parfois tronquée.
+   Ouvrir un sous-module sous Windows ne crée plus d&#39;onglet
+   en double.</pre> <details open> <summary class="hud">Files</summary> <ul> <li> <a href="https://github.com/IMAMx39/gitlo-releases/releases/download/v0.2.1/Gitlo-0.2.1-linux-x64.tar.gz">Gitlo-0.2.1-linux-x64.tar.gz</a> <span class="muted">11.2 MB</span> </li><li> <a href="https://github.com/IMAMx39/gitlo-releases/releases/download/v0.2.1/Gitlo-0.2.1.dmg">Gitlo-0.2.1.dmg</a> <span class="muted">23.8 MB</span> </li><li> <a href="https://github.com/IMAMx39/gitlo-releases/releases/download/v0.2.1/Gitlo-Setup-0.2.1.exe">Gitlo-Setup-0.2.1.exe</a> <span class="muted">11.4 MB</span> </li> </ul> </details> </div> </li><li id="v0.2.0"> <div class="versions__id"> <a href="#v0.2.0">v0.2.0</a> <time datetime="2026-10-05T14:44:48Z">October 5, 2026</time> </div> <div>  <pre lang="fr">Merge remote-tracking branch &#39;refs/remotes/origin/imgbot&#39;</pre> <details> <summary class="hud">Files</summary> <ul> <li> <a href="https://github.com/IMAMx39/gitlo-releases/releases/download/v0.2.0/Gitlo-0.2.0-linux-x64.tar.gz">Gitlo-0.2.0-linux-x64.tar.gz</a> <span class="muted">11.0 MB</span> </li><li> <a href="https://github.com/IMAMx39/gitlo-releases/releases/download/v0.2.0/Gitlo-0.2.0.dmg">Gitlo-0.2.0.dmg</a> <span class="muted">23.6 MB</span> </li><li> <a href="https://github.com/IMAMx39/gitlo-releases/releases/download/v0.2.0/Gitlo-Setup-0.2.0.exe">Gitlo-Setup-0.2.0.exe</a> <span class="muted">11.3 MB</span> </li> </ul> </details> </div> </li><li id="v0.1.9"> <div class="versions__id"> <a href="#v0.1.9">v0.1.9</a> <time datetime="2026-10-05T09:50:30Z">October 5, 2026</time> </div> <div>  <pre lang="fr">💻 Terminal intégré (Ctrl+J)
+   Un vrai terminal sous chaque dépôt, ouvert dans son dossier :
+   PowerShell, cmd, Git Bash, bash ou zsh, au choix dans
+   Paramètres › Terminal.
+   Couleurs du thème, copier / coller avec Ctrl+Shift+C / V,
+   et l&#39;historique se met à jour après vos commandes git.
+   Le shell continue de tourner quand vous masquez le panneau.
+
+🍵 Gitea
+   Déclarez votre serveur Gitea dans Paramètres › Comptes :
+   pull requests, issues, clone depuis votre compte, statut CI
+   des commits et runs Gitea Actions (lecture seule).
+
+🔐 Cloner un dépôt privé en HTTPS
+   Saisissez votre identifiant et votre mot de passe (ou jeton)
+   au moment du clone : git les garde pour les fetch et push
+   suivants.</pre> <details> <summary class="hud">Files</summary> <ul> <li> <a href="https://github.com/IMAMx39/gitlo-releases/releases/download/v0.1.9/Gitlo-0.1.9-linux-x64.tar.gz">Gitlo-0.1.9-linux-x64.tar.gz</a> <span class="muted">11.0 MB</span> </li><li> <a href="https://github.com/IMAMx39/gitlo-releases/releases/download/v0.1.9/Gitlo-0.1.9.dmg">Gitlo-0.1.9.dmg</a> <span class="muted">23.5 MB</span> </li><li> <a href="https://github.com/IMAMx39/gitlo-releases/releases/download/v0.1.9/Gitlo-Setup-0.1.9.exe">Gitlo-Setup-0.1.9.exe</a> <span class="muted">11.3 MB</span> </li> </ul> </details> </div> </li><li id="v0.1.8"> <div class="versions__id"> <a href="#v0.1.8">v0.1.8</a> <time datetime="2026-10-02T14:45:21Z">October 2, 2026</time> </div> <div>  <pre lang="fr">⚙️ CI/CD intégrée (Ctrl+4)
+   Vos runs GitHub Actions et pipelines GitLab directement dans Gitlo :
+   liste des exécutions, jobs, et log de chaque job.
+   Le log s&#39;affiche comme sur GitHub : étapes repliables avec leur
+   statut et leur durée, erreurs en rouge, liens cliquables.
+   Relancez les jobs en échec ou annulez un run en cours.
+   Rafraîchi automatiquement tant qu&#39;un run tourne.
+   Un clic sur la pastille CI d&#39;un commit ouvre son run.
+
+🏢 GitHub Enterprise et GitLab auto-hébergé
+   Déclarez le serveur de votre entreprise dans
+   Paramètres › Comptes : pull requests, CI, issues et clone
+   fonctionnent comme sur github.com et gitlab.com.
+
+🐛 Corrections
+   Créer une pull request vers une branche pas encore poussée
+   (develop après l&#39;initialisation Git Flow) propose maintenant
+   de la publier d&#39;abord.
+   Les erreurs de GitHub indiquent le champ en cause.</pre> <details> <summary class="hud">Files</summary> <ul> <li> <a href="https://github.com/IMAMx39/gitlo-releases/releases/download/v0.1.8/Gitlo-0.1.8-linux-x64.tar.gz">Gitlo-0.1.8-linux-x64.tar.gz</a> <span class="muted">10.8 MB</span> </li><li> <a href="https://github.com/IMAMx39/gitlo-releases/releases/download/v0.1.8/Gitlo-0.1.8.dmg">Gitlo-0.1.8.dmg</a> <span class="muted">23.2 MB</span> </li><li> <a href="https://github.com/IMAMx39/gitlo-releases/releases/download/v0.1.8/Gitlo-Setup-0.1.8.exe">Gitlo-Setup-0.1.8.exe</a> <span class="muted">11.2 MB</span> </li> </ul> </details> </div> </li><li id="v0.1.7"> <div class="versions__id"> <a href="#v0.1.7">v0.1.7</a> <time datetime="2026-10-02T08:59:10Z">October 2, 2026</time> </div> <div>  <pre lang="fr">🎨 Thèmes
+   15 palettes au choix : Kraken Night, Dracula, One Dark, Tokyo Night,
+   Catppuccin, Nord, Gruvbox, Solarized, GitHub…
+   Choisissez un thème sombre et un thème clair séparément : en mode
+   Système, Gitlo passe de l&#39;un à l&#39;autre tout seul.
+   Chaque thème a sa propre coloration syntaxique dans le diff, le blame
+   et la vue de fichier.
+
+⚙️ Paramètres
+   Menu latéral par section et réglages regroupés dans des cartes.
+   Aperçu de chaque palette avant de la choisir.</pre> <details> <summary class="hud">Files</summary> <ul> <li> <a href="https://github.com/IMAMx39/gitlo-releases/releases/download/v0.1.7/Gitlo-0.1.7-linux-x64.tar.gz">Gitlo-0.1.7-linux-x64.tar.gz</a> <span class="muted">10.8 MB</span> </li><li> <a href="https://github.com/IMAMx39/gitlo-releases/releases/download/v0.1.7/Gitlo-0.1.7.dmg">Gitlo-0.1.7.dmg</a> <span class="muted">23.0 MB</span> </li><li> <a href="https://github.com/IMAMx39/gitlo-releases/releases/download/v0.1.7/Gitlo-Setup-0.1.7.exe">Gitlo-Setup-0.1.7.exe</a> <span class="muted">11.2 MB</span> </li> </ul> </details> </div> </li><li id="v0.1.6"> <div class="versions__id"> <a href="#v0.1.6">v0.1.6</a> <time datetime="2026-10-01T11:19:10Z">October 1, 2026</time> </div> <div>  <pre lang="fr">🔍 Diff côte à côte — fichier complet
+   Nouveau bouton dans la barre du diff pour afficher tout le fichier
+   avant/après, pas seulement les hunks modifiés. Choix persisté.
+
+🚀 Commit &amp; Push
+   Commitez et poussez en une seule action depuis la zone de commit.</pre> <details> <summary class="hud">Files</summary> <ul> <li> <a href="https://github.com/IMAMx39/gitlo-releases/releases/download/v0.1.6/Gitlo-0.1.6-linux-x64.tar.gz">Gitlo-0.1.6-linux-x64.tar.gz</a> <span class="muted">10.8 MB</span> </li><li> <a href="https://github.com/IMAMx39/gitlo-releases/releases/download/v0.1.6/Gitlo-0.1.6.dmg">Gitlo-0.1.6.dmg</a> <span class="muted">23.0 MB</span> </li><li> <a href="https://github.com/IMAMx39/gitlo-releases/releases/download/v0.1.6/Gitlo-Setup-0.1.6.exe">Gitlo-Setup-0.1.6.exe</a> <span class="muted">11.1 MB</span> </li> </ul> </details> </div> </li><li id="v0.1.5"> <div class="versions__id"> <a href="#v0.1.5">v0.1.5</a> <time datetime="2026-10-01T10:21:36Z">October 1, 2026</time> </div> <div>  <pre lang="fr">fix split view</pre> <details> <summary class="hud">Files</summary> <ul> <li> <a href="https://github.com/IMAMx39/gitlo-releases/releases/download/v0.1.5/Gitlo-0.1.5-linux-x64.tar.gz">Gitlo-0.1.5-linux-x64.tar.gz</a> <span class="muted">10.8 MB</span> </li><li> <a href="https://github.com/IMAMx39/gitlo-releases/releases/download/v0.1.5/Gitlo-0.1.5.dmg">Gitlo-0.1.5.dmg</a> <span class="muted">23.0 MB</span> </li><li> <a href="https://github.com/IMAMx39/gitlo-releases/releases/download/v0.1.5/Gitlo-Setup-0.1.5.exe">Gitlo-Setup-0.1.5.exe</a> <span class="muted">11.1 MB</span> </li> </ul> </details> </div> </li><li id="v0.1.4"> <div class="versions__id"> <a href="#v0.1.4">v0.1.4</a> <time datetime="2026-09-30T13:10:47Z">September 30, 2026</time> </div> <div>  <pre lang="fr">🚀 Nouveau : Assistant IA pour les commits &amp; Résolution de conflits
+
+✨ Assistant IA intelligent :
+  • 📝 Génération automatique de messages de commit (Conventional Commits) à partir du diff
+  • 🌐 Support multi-fournisseurs :
+      - 🦙 Ollama (100% local, gratuit et respectueux de la vie privée)
+      - 🧠 OpenAI / ChatGPT (GPT-4o, GPT-4o-mini)
+      - 🎭 Claude (Anthropic 3.5 Haiku &amp; Sonnet)
+      - ⚡ Mistral AI (Codestral)
+      - 💎 Google Gemini (Gemini 2.0 Flash)
+
+✏️ Personnalisation du prompt :
+  • 🛠️ Éditeur dédié dans les Paramètres avec aperçu
+  • 🧩 Variables dynamiques : {diff}, {hint}, {language}
+  • 🔄 Bouton de restauration du prompt par défaut en un clic
+
+🔒 Sécurité &amp; Confort :
+  • 🛡️ Stockage sécurisé des clés API dans le trousseau de votre OS
+  • 📶 Testeur de connexion en direct avec indicateur d&#39;état
+
+⚔️ Git :
+  • 🧩 Nouveau résolveur interactif des conflits de fusion</pre> <details> <summary class="hud">Files</summary> <ul> <li> <a href="https://github.com/IMAMx39/gitlo-releases/releases/download/v0.1.4/Gitlo-0.1.4-linux-x64.tar.gz">Gitlo-0.1.4-linux-x64.tar.gz</a> <span class="muted">10.8 MB</span> </li><li> <a href="https://github.com/IMAMx39/gitlo-releases/releases/download/v0.1.4/Gitlo-0.1.4.dmg">Gitlo-0.1.4.dmg</a> <span class="muted">23.0 MB</span> </li><li> <a href="https://github.com/IMAMx39/gitlo-releases/releases/download/v0.1.4/Gitlo-Setup-0.1.4.exe">Gitlo-Setup-0.1.4.exe</a> <span class="muted">11.1 MB</span> </li> </ul> </details> </div> </li><li id="v0.1.3"> <div class="versions__id"> <a href="#v0.1.3">v0.1.3</a> <time datetime="2026-09-29T13:35:30Z">September 29, 2026</time> </div> <div>  <pre lang="fr">Nouveau : Git Flow intégré.
+- Initialiser Git Flow (branches, préfixes, préfixe de tag), compatible avec l&#39;extension git-flow
+- Démarrer une feature, une release ou un hotfix (version proposée d&#39;après le dernier tag)
+- Publier la branche et proposer une pull request
+- Terminer : merge local ou pull request, squash, tag, suppression des branches, push
+- Reprise après un conflit, annulation en une fois (⌘Z / Ctrl+Z)
+- Bouton « Flow » dans la barre d&#39;outils, section Git Flow dans la barre latérale, commandes dans la palette
+
+Corrigé : la version Linux démarre à nouveau sur Ubuntu 20.04 / Debian 11 et versions plus récentes.</pre> <details> <summary class="hud">Files</summary> <ul> <li> <a href="https://github.com/IMAMx39/gitlo-releases/releases/download/v0.1.3/Gitlo-0.1.3-linux-x64.tar.gz">Gitlo-0.1.3-linux-x64.tar.gz</a> <span class="muted">10.6 MB</span> </li><li> <a href="https://github.com/IMAMx39/gitlo-releases/releases/download/v0.1.3/Gitlo-0.1.3.dmg">Gitlo-0.1.3.dmg</a> <span class="muted">22.4 MB</span> </li><li> <a href="https://github.com/IMAMx39/gitlo-releases/releases/download/v0.1.3/Gitlo-Setup-0.1.3.exe">Gitlo-Setup-0.1.3.exe</a> <span class="muted">11.1 MB</span> </li> </ul> </details> </div> </li><li id="v0.1.2"> <div class="versions__id"> <a href="#v0.1.2">v0.1.2</a> <time datetime="2026-09-28T16:06:13Z">September 28, 2026</time> </div> <div>  <pre lang="fr">Nouveau : fenêtre « Quoi de neuf » après chaque mise à jour.</pre> <details> <summary class="hud">Files</summary> <ul> <li> <a href="https://github.com/IMAMx39/gitlo-releases/releases/download/v0.1.2/Gitlo-0.1.2-linux-x64.tar.gz">Gitlo-0.1.2-linux-x64.tar.gz</a> <span class="muted">10.6 MB</span> </li><li> <a href="https://github.com/IMAMx39/gitlo-releases/releases/download/v0.1.2/Gitlo-0.1.2.dmg">Gitlo-0.1.2.dmg</a> <span class="muted">22.6 MB</span> </li><li> <a href="https://github.com/IMAMx39/gitlo-releases/releases/download/v0.1.2/Gitlo-Setup-0.1.2.exe">Gitlo-Setup-0.1.2.exe</a> <span class="muted">11.0 MB</span> </li> </ul> </details> </div> </li><li id="v0.1.1"> <div class="versions__id"> <a href="#v0.1.1">v0.1.1</a> <time datetime="2026-09-28T15:49:14Z">September 28, 2026</time> </div> <div>  <pre lang="fr">Windows : `Gitlo-Setup-*.exe` (installation sans droits administrateur, mises à jour automatiques).
+macOS : `Gitlo-*.dmg` (application non signée : clic droit › Ouvrir au premier lancement).
+Linux : `Gitlo-*-linux-x64.tar.gz` (extraire puis lancer `gitlow` ; nécessite libsecret).</pre> <details> <summary class="hud">Files</summary> <ul> <li> <a href="https://github.com/IMAMx39/gitlo-releases/releases/download/v0.1.1/Gitlo-0.1.1-linux-x64.tar.gz">Gitlo-0.1.1-linux-x64.tar.gz</a> <span class="muted">10.6 MB</span> </li><li> <a href="https://github.com/IMAMx39/gitlo-releases/releases/download/v0.1.1/Gitlo-0.1.1.dmg">Gitlo-0.1.1.dmg</a> <span class="muted">22.6 MB</span> </li><li> <a href="https://github.com/IMAMx39/gitlo-releases/releases/download/v0.1.1/Gitlo-Setup-0.1.1.exe">Gitlo-Setup-0.1.1.exe</a> <span class="muted">11.0 MB</span> </li> </ul> </details> </div> </li> </ol> </section>  <footer> <p>Gitlo, a desktop Git client. Designed and built by <a href="https://imamdev.fr/" rel="author">Imam MAASSOU</a> · © 2026</p> <a href="https://github.com/IMAMx39/gitlo-releases/releases">Releases on GitHub</a> <a href="https://github.com/IMAMx39/gitlo-releases/issues">Report an issue</a> <a href="/en/license/">License</a> </footer> </main> <script type="module">const s=document.documentElement,c=[...document.querySelectorAll("[data-set-theme]")],l=()=>c.forEach(e=>e.setAttribute("aria-pressed",String(e.dataset.setTheme===(s.dataset.theme||"auto"))));c.forEach(e=>e.addEventListener("click",()=>{const t=e.dataset.setTheme;t==="auto"?delete s.dataset.theme:s.dataset.theme=t;try{t==="auto"?localStorage.removeItem("gitlo-theme"):localStorage.setItem("gitlo-theme",t)}catch{}}));new MutationObserver(l).observe(s,{attributeFilter:["data-theme"]});l();document.querySelectorAll(".views").forEach(e=>{const t=e.closest(".window")?.querySelector(".shot"),o=[...e.querySelectorAll("button")];o.forEach(a=>a.addEventListener("click",()=>{o.forEach(r=>r.setAttribute("aria-pressed",String(r===a))),t&&(t.src=a.dataset.src,t.alt=a.dataset.alt)}))});</script> </body> </html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html><html lang="fr"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Bien démarrer · Gitlo</title><meta name="description" content="Installer Gitlo, ouvrir un premier dépôt et faire le tour de l'interface."><link rel="canonical" href="https://gitlo.imamdev.fr/fr/docs/"><link rel="alternate" hreflang="fr" href="https://gitlo.imamdev.fr/fr/docs/"><link rel="alternate" hreflang="en" href="https://gitlo.imamdev.fr/en/docs/"><link rel="icon" type="image/png" href="/logo.png"><meta property="og:type" content="website"><meta property="og:title" content="Bien démarrer · Gitlo"><meta property="og:description" content="Installer Gitlo, ouvrir un premier dépôt et faire le tour de l'interface."><meta property="og:image" content="https://gitlo.imamdev.fr/logo.png"><meta property="og:locale" content="fr_FR"><meta name="twitter:card" content="summary"><script>
+      try {
+        const saved = localStorage.getItem('gitlo-theme');
+        if (saved === 'light' || saved === 'dark') document.documentElement.dataset.theme = saved;
+      } catch {}
+    </script><script defer src="https://stats.imamdev.fr/script.js" data-website-id="29a980e3-3a11-45af-b08d-0440c025eb9b" data-domains="gitlo.imamdev.fr"></script><link rel="stylesheet" href="/_astro/changelog.Bu9qhlOW.css"></head> <body> <header class="topbar"> <a class="brand" href="/fr/"><img src="/logo.png" alt="" width="26" height="26">Gitlo</a> <nav class="links hud" aria-label="Sections du site"> <a href="/fr/#features">Fonctionnalités</a><a href="/fr/download/">Télécharger</a><a href="/fr/changelog/">Nouveautés</a><a href="/fr/docs/" aria-current="page">Documentation</a> </nav> <div class="langs hud" role="group" aria-label="Langue"> <a href="/fr/docs/" hreflang="fr" lang="fr" aria-current="true">fr</a><a href="/en/docs/" hreflang="en" lang="en" aria-current="false">en</a> </div> <div class="themes" role="group" aria-label="Thème"> <button type="button" data-set-theme="auto" aria-label="Thème du système" title="Thème du système"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H4zM9 20h6M12 16v4"></path></svg></button><button type="button" data-set-theme="light" aria-label="Thème clair" title="Thème clair"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM12 3v1.5M12 19.5V21M3 12h1.5M19.5 12H21M5.6 5.6l1 1M17.4 17.4l1 1M5.6 18.4l1-1M17.4 6.6l1-1"></path></svg></button><button type="button" data-set-theme="dark" aria-label="Thème sombre" title="Thème sombre"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"></path></svg></button> </div> <a class="topbar__cta" href="/fr/download/"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M8 11l4 4 4-4M4 20h16"></path></svg><span>Télécharger</span></a> </header> <main class="page">  <section class="section"> <div class="bar hud"><p><span>01 /</span> Documentation</p><p>1 / 6</p></div> <div class="docs"> <nav class="docs__nav" aria-label="Documentation"> <p class="hud">Documentation</p> <a href="/fr/docs/getting-started/" aria-current="page"> Bien démarrer </a><a href="/fr/docs/shortcuts/"> Raccourcis clavier </a><a href="/fr/docs/git-flow/"> Git Flow </a><a href="/fr/docs/accounts/"> Comptes et hébergeurs </a><a href="/fr/docs/network-shares/"> Dépôts sur un partage réseau </a><a href="/fr/docs/faq/"> FAQ et dépannage </a> </nav> <article class="prose"> <h1>Bien démarrer</h1> <p class="intro">Installer Gitlo, ouvrir un premier dépôt et faire le tour de l&#39;interface.</p> <h2 id="prérequis">Prérequis</h2>
+<p>Gitlo s’appuie sur le <strong>binaire <code>git</code></strong> installé sur votre machine. Il hérite ainsi de votre configuration, de vos hooks,
+de votre credential helper, de SSH, de GPG et de Git LFS. Vérifiez qu’il est dans le <code>PATH</code> :</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">git</span><span style="color:#79B8FF"> --version</span></span></code></pre>
+<p>S’il est absent, Gitlo vous le signale au démarrage.</p>
+<h2 id="installation">Installation</h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Système</th><th>Fichier</th><th>Remarques</th></tr></thead><tbody><tr><td>Windows</td><td><code>Gitlo-Setup-x.y.z.exe</code></td><td>Installation par utilisateur, sans droits administrateur. Mises à jour automatiques.</td></tr><tr><td>macOS</td><td><code>Gitlo-x.y.z.dmg</code></td><td>Glissez Gitlo dans Applications. L’application n’est pas signée : au premier lancement, clic droit › <strong>Ouvrir</strong>.</td></tr><tr><td>Linux</td><td><code>Gitlo-x.y.z-linux-x64.tar.gz</code></td><td>Ubuntu 20.04 / Debian 11 ou plus récent. Extrayez l’archive, puis lancez <code>gitlow</code>. Nécessite <code>libsecret</code>.</td></tr></tbody></table>
+<h2 id="ouvrir-un-dépôt">Ouvrir un dépôt</h2>
+<ul>
+<li><strong>Ouvrir</strong> (<kbd>Ctrl</kbd> <kbd>O</kbd>) : choisissez le dossier d’un dépôt existant.</li>
+<li><strong>Cloner un dépôt…</strong> et <strong>Nouveau dépôt…</strong> se trouvent dans la palette de commandes (<kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>P</kbd>).</li>
+<li>Une fois connecté à GitHub, GitLab ou Gitea, vous pouvez aussi cloner directement depuis votre compte.</li>
+</ul>
+<p>Chaque dépôt s’ouvre dans un onglet. Les onglets et les dépôts récents sont restaurés au lancement suivant.</p>
+<h2 id="linterface">L’interface</h2>
+<ul>
+<li><strong>Barre latérale</strong> : branches locales et distantes (rangées en dossiers pour <code>feature/…</code>), tags triés par version,
+distants, stashes, submodules et worktrees.</li>
+<li><strong>Historique</strong> (<kbd>Ctrl</kbd> <kbd>1</kbd>) : graphe des commits avec les branches et les tags, et le détail du commit
+sélectionné (fichiers et diff).</li>
+<li><strong>Modifications</strong> (<kbd>Ctrl</kbd> <kbd>2</kbd>) : fichiers indexés, non indexés et non suivis, et la zone de commit.</li>
+<li><strong>Pull requests</strong> (<kbd>Ctrl</kbd> <kbd>3</kbd>) et <strong>CI</strong> (<kbd>Ctrl</kbd> <kbd>4</kbd>), une fois un compte d’hébergeur connecté.</li>
+<li><strong>Terminal</strong> (<kbd>Ctrl</kbd> <kbd>J</kbd>) : un shell ouvert dans le dossier du dépôt.</li>
+</ul>
+<blockquote>
+<p>Sous macOS, remplacez <kbd>Ctrl</kbd> par <kbd>⌘</kbd> dans tous les raccourcis.</p>
+</blockquote>
+<h2 id="premier-commit">Premier commit</h2>
+<ol>
+<li>Dans <strong>Modifications</strong>, sélectionnez un fichier et appuyez sur <kbd>Espace</kbd> pour l’indexer.
+Vous pouvez aussi indexer un hunk, ou une seule ligne, depuis le diff.</li>
+<li>Écrivez le message dans la zone de commit.</li>
+<li>Validez avec <kbd>Ctrl</kbd> <kbd>Entrée</kbd>. En cas d’erreur, <kbd>Ctrl</kbd> <kbd>Z</kbd> annule le commit.</li>
+<li>Poussez avec <kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>U</kbd>.</li>
+</ol> <nav class="pager"> <span></span> <a href="/fr/docs/shortcuts/"> <small>→</small> Raccourcis clavier </a> </nav> </article> <aside class="docs__toc"> <p class="hud">Sur cette page</p> <a href="#prérequis">Prérequis</a><a href="#installation">Installation</a><a href="#ouvrir-un-dépôt">Ouvrir un dépôt</a><a href="#linterface">L’interface</a><a href="#premier-commit">Premier commit</a> </aside> </div> </section>  <footer> <p>Gitlo, client Git desktop. Conçu et développé par <a href="https://imamdev.fr/" rel="author">Imam MAASSOU</a> · © 2026</p> <a href="https://github.com/IMAMx39/gitlo-releases/releases">Releases sur GitHub</a> <a href="https://github.com/IMAMx39/gitlo-releases/issues">Signaler un problème</a> <a href="/fr/license/">Licence</a> </footer> </main> <script type="module">const s=document.documentElement,c=[...document.querySelectorAll("[data-set-theme]")],l=()=>c.forEach(e=>e.setAttribute("aria-pressed",String(e.dataset.setTheme===(s.dataset.theme||"auto"))));c.forEach(e=>e.addEventListener("click",()=>{const t=e.dataset.setTheme;t==="auto"?delete s.dataset.theme:s.dataset.theme=t;try{t==="auto"?localStorage.removeItem("gitlo-theme"):localStorage.setItem("gitlo-theme",t)}catch{}}));new MutationObserver(l).observe(s,{attributeFilter:["data-theme"]});l();document.querySelectorAll(".views").forEach(e=>{const t=e.closest(".window")?.querySelector(".shot"),o=[...e.querySelectorAll("button")];o.forEach(a=>a.addEventListener("click",()=>{o.forEach(r=>r.setAttribute("aria-pressed",String(r===a))),t&&(t.src=a.dataset.src,t.alt=a.dataset.alt)}))});</script> </body> </html>
